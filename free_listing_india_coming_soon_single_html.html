@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Listing India – Coming Soon | Free Business Listing in India</title>
+  <meta name="description" content="Free Listing India is launching soon. Add your business for free, improve local visibility, and help customers find your shop, service, or company online." />
+  <meta name="keywords" content="free listing India, free business listing India, local business directory India, list business online free, Indian business directory" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://your-domain.com/" />
+
+  <meta property="og:title" content="Free Listing India – Coming Soon" />
+  <meta property="og:description" content="A simple way for Indian businesses to get discovered online. Free Listing India is launching soon." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-domain.com/" />
+  <meta property="og:locale" content="en_IN" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Free Listing India – Coming Soon" />
+  <meta name="twitter:description" content="Add your Indian business online for free. Free Listing India is launching soon." />
+
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --text: #17202a;
+      --muted: #5f6b7a;
+      --line: #dde3ea;
+      --primary: #155eef;
+      --primary-dark: #0f49bf;
+      --soft: #eef4ff;
+      --success: #0f7b4f;
+      --shadow: 0 18px 45px rgba(23, 32, 42, 0.08);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 12px;
+      background: var(--text);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      z-index: 20;
+    }
+
+    .skip-link:focus {
+      left: 12px;
+    }
+
+    .site-header {
+      background: rgba(255, 255, 255, 0.92);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(10px);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-size: 20px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--primary);
+    }
+
+    .page {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 56px 20px 28px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(320px, 0.88fr);
+      gap: 34px;
+      align-items: center;
+      padding: 28px 0 46px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 16px;
+      padding: 7px 12px;
+      border: 1px solid #bfd0ff;
+      background: var(--soft);
+      color: #1646a3;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.15;
+      letter-spacing: -0.045em;
+      margin: 0;
+    }
+
+    h1 {
+      max-width: 720px;
+      font-size: clamp(40px, 7vw, 72px);
+    }
+
+    .lead {
+      max-width: 650px;
+      margin: 20px 0 0;
+      font-size: 18px;
+      color: var(--muted);
+    }
+
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 180ms ease, transform 180ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--text);
+      border-color: var(--line);
+    }
+
+    .button.secondary:hover,
+    .button.secondary:focus-visible {
+      background: #f1f4f8;
+    }
+
+    .trust-line {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .countdown-card {
+      padding: 28px;
+    }
+
+    .countdown-card h2 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .countdown-card p {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 20px 0 22px;
+    }
+
+    .time-box {
+      padding: 16px 8px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      text-align: center;
+      background: #fbfcfe;
+    }
+
+    .time-box strong {
+      display: block;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1;
+      letter-spacing: -0.05em;
+    }
+
+    .time-box span {
+      display: block;
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .notify-form {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      min-height: 46px;
+      padding: 0 13px;
+      border: 1px solid #cfd8e3;
+      border-radius: 12px;
+      font: inherit;
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.12);
+    }
+
+    .form-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .section {
+      padding: 54px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 26px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin: 12px 0 0;
+      font-size: 17px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .benefit {
+      padding: 22px;
+      min-height: 200px;
+    }
+
+    .benefit-number {
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--soft);
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .benefit h3 {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .benefit p,
+    .simple-list p,
+    .faq p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .simple-list {
+      padding: 26px;
+    }
+
+    .simple-list ul {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .simple-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--text);
+    }
+
+    .simple-list li::before {
+      content: "✓";
+      color: var(--success);
+      font-weight: 800;
+    }
+
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .seo-copy {
+      padding: 30px;
+    }
+
+    .seo-copy p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .seo-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .faq-wrap {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq {
+      padding: 20px 22px;
+    }
+
+    .faq h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+      letter-spacing: -0.025em;
+    }
+
+    .final-cta {
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      background: #101828;
+      color: #fff;
+      border-radius: var(--radius);
+    }
+
+    .final-cta h2 {
+      font-size: clamp(28px, 4vw, 42px);
+    }
+
+    .final-cta p {
+      margin: 10px 0 0;
+      color: #cbd5e1;
+      max-width: 620px;
+    }
+
+    .final-cta .button {
+      background: #fff;
+      color: #101828;
+      flex: 0 0 auto;
+    }
+
+    .site-footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 22px 20px 40px;
+      color: var(--muted);
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .site-footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .site-footer a:hover,
+    .site-footer a:focus-visible {
+      color: var(--primary);
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+
+      .countdown-card {
+        max-width: 620px;
+      }
+
+      .final-cta {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .page {
+        padding-top: 34px;
+      }
+
+      .hero {
+        padding-top: 18px;
+      }
+
+      .field-row,
+      .countdown {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
+
+      .site-footer {
+        flex-direction: column;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Free Listing India",
+    "url": "https://your-domain.com/",
+    "description": "Free Listing India is a coming soon business listing platform for Indian shops, service providers, companies, and local professionals.",
+    "inLanguage": "en-IN",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://your-domain.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Free Listing India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Free Listing India is a business listing platform launching soon to help Indian businesses create free online listings and become easier to discover by local customers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who can add a free business listing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shops, retailers, wholesalers, service providers, local professionals, startups, agencies, and small businesses across India will be able to add their business details."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is listing a business free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The platform is being built with free business listing as the core offering. Businesses can join the early access list before launch."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" aria-label="Site header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Free Listing India home">
+        <span class="brand-mark">FL</span>
+        <span>Free Listing India</span>
+      </a>
+      <div class="nav-links" aria-label="Page links">
+        <a href="#benefits">Benefits</a>
+        <a href="#who">Who can list</a>
+        <a href="#faq">FAQ</a>
+        <a href="#notify">Join early access</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Coming Soon for Indian Businesses</p>
+        <h1 id="hero-title">List your business online for free in India.</h1>
+        <p class="lead">
+          Free Listing India is a simple business directory built to help shops, service providers, local professionals, startups, and growing companies get discovered by customers searching online.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#notify">Join the pre-launch list</a>
+          <a class="button secondary" href="#benefits">Learn what is coming</a>
+        </div>
+        <p class="trust-line">Built for local visibility, clear business details, and easy customer discovery.</p>
+      </div>
+
+      <aside class="panel countdown-card" aria-labelledby="countdown-title">
+        <h2 id="countdown-title">Launch countdown</h2>
+        <p>We are preparing a cleaner way to add and find Indian businesses online.</p>
+
+        <div class="countdown" role="timer" aria-live="polite" aria-label="Time remaining until launch">
+          <div class="time-box">
+            <strong id="days">00</strong>
+            <span>Days</span>
+          </div>
+          <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>Hours</span>
+          </div>
+          <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>Minutes</span>
+          </div>
+          <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+
+        <form id="notify" class="notify-form" aria-label="Early access form">
+          <div class="field-row">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Mobile number" required />
+            </div>
+          </div>
+          <div>
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" autocomplete="organization" placeholder="Shop, service, or company name" required />
+          </div>
+          <div>
+            <label for="category">Business category</label>
+            <select id="category" name="category" required>
+              <option value="">Select category</option>
+              <option>Shop / Retail Store</option>
+              <option>Service Provider</option>
+              <option>Wholesaler / Distributor</option>
+              <option>Professional / Consultant</option>
+              <option>Restaurant / Food Business</option>
+              <option>Other Local Business</option>
+            </select>
+          </div>
+          <button class="button" type="submit">Notify me on launch</button>
+          <p id="formMessage" class="form-note">No spam. Only launch and early access updates.</p>
+        </form>
+      </aside>
+    </section>
+
+    <section id="benefits" class="section" aria-labelledby="benefits-title">
+      <div class="section-heading">
+        <h2 id="benefits-title">A clean business listing platform made for India.</h2>
+        <p>
+          Many customers search online before calling, visiting, or buying. Free Listing India will help businesses publish important details in a simple format that customers can understand quickly.
+        </p>
+      </div>
+
+      <div class="benefits">
+        <article class="panel benefit">
+          <span class="benefit-number">1</span>
+          <h3>Free online presence</h3>
+          <p>Create a basic business listing with your name, category, location, contact details, working hours, and short description.</p>
+        </article>
+        <article class="panel benefit">
+          <span class="benefit-number">2</span>
+          <h3>Local customer discovery</h3>
+          <p>Make it easier for nearby customers to find your business when they are looking for relevant products or services.</p>
+        </article>
+        <article class="panel benefit">
+          <span class="benefit-number">3</span>
+          <h3>Simple business details</h3>
+          <p>Show useful information clearly so customers can decide faster and contact your business with confidence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="who" class="section" aria-labelledby="who-title">
+      <div class="split">
+        <div class="section-heading">
+          <h2 id="who-title">Who will be able to list?</h2>
+          <p>
+            Free Listing India is planned for real Indian businesses that want a simple, searchable online listing without a complicated setup.
+          </p>
+        </div>
+
+        <div class="panel simple-list">
+          <h3>Ideal for</h3>
+          <ul>
+            <li>Local shops, showrooms, and retail stores</li>
+            <li>Service providers, repair experts, and home service businesses</li>
+            <li>Wholesalers, distributors, and suppliers</li>
+            <li>Clinics, coaching classes, agencies, and consultants</li>
+            <li>Restaurants, cafes, food businesses, and cloud kitchens</li>
+            <li>Startups, small businesses, and growing local brands</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <h2 id="categories-title">Popular listing categories</h2>
+        <p>
+          The platform will support everyday categories customers commonly search for across Indian cities, towns, and local markets.
+        </p>
+        <div class="categories" aria-label="Popular categories">
+          <span class="tag">Retail Shops</span>
+          <span class="tag">Electronics</span>
+          <span class="tag">Fashion</span>
+          <span class="tag">Gifts & Stationery</span>
+          <span class="tag">Restaurants</span>
+          <span class="tag">Home Services</span>
+          <span class="tag">Real Estate</span>
+          <span class="tag">Education</span>
+          <span class="tag">Health & Wellness</span>
+          <span class="tag">Travel</span>
+          <span class="tag">Automobile</span>
+          <span class="tag">Professional Services</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="seo-title">
+      <article class="panel seo-copy">
+        <h2 id="seo-title">Free business listing in India, launching soon</h2>
+        <p>
+          Free Listing India is being developed as a reliable local business directory for India. The goal is to help businesses create a free listing page that can include essential details such as business name, category, address, phone number, service area, opening hours, and a short introduction.
+        </p>
+        <p>
+          Whether you run a small shop, provide local services, manage a wholesale business, operate a restaurant, or offer professional consulting, a clear online listing can help customers understand what you offer before they contact you.
+        </p>
+        <p>
+          Our pre-launch page is now live so business owners, agencies, and local entrepreneurs can join the early access list. Once launched, Free Listing India will focus on simple listings, easy discovery, and practical information that helps customers connect with businesses across India.
+        </p>
+      </article>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p>Answers for business owners who want to list their company, shop, or service after launch.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <article class="panel faq">
+          <h3>What is Free Listing India?</h3>
+          <p>Free Listing India is a coming soon business listing platform for Indian businesses that want to be easier to find online.</p>
+        </article>
+        <article class="panel faq">
+          <h3>Will business listing be free?</h3>
+          <p>Yes, the platform is being built with free business listing as the main offering for shops, service providers, professionals, and local companies.</p>
+        </article>
+        <article class="panel faq">
+          <h3>Can businesses from any Indian city join?</h3>
+          <p>The plan is to support businesses across India, including metro cities, small towns, and local markets.</p>
+        </article>
+        <article class="panel faq">
+          <h3>What details should I keep ready?</h3>
+          <p>Keep your business name, category, phone number, address, city, opening hours, service area, and a short business description ready.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Final call to action">
+      <div class="final-cta">
+        <div>
+          <h2>Be ready before launch.</h2>
+          <p>Join the early access list and get notified when Free Listing India opens for business submissions.</p>
+        </div>
+        <a class="button" href="#notify">Join early access</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Free Listing India. All rights reserved.</span>
+    <span><a href="mailto:hello@your-domain.com">hello@your-domain.com</a></span>
+  </footer>
+
+  <script>
+    /* Change this launch date as needed. Format: YYYY-MM-DDTHH:MM:SS+05:30 */
+    const LAUNCH_DATE = "2026-08-15T10:00:00+05:30";
+
+    const countdownItems = {
+      days: document.getElementById("days"),
+      hours: document.getElementById("hours"),
+      minutes: document.getElementById("minutes"),
+      seconds: document.getElementById("seconds")
+    };
+
+    function formatNumber(value) {
+      return String(value).padStart(2, "0");
+    }
+
+    function updateCountdown() {
+      const launchTime = new Date(LAUNCH_DATE).getTime();
+      const now = new Date().getTime();
+      const distance = launchTime - now;
+
+      if (distance <= 0) {
+        countdownItems.days.textContent = "00";
+        countdownItems.hours.textContent = "00";
+        countdownItems.minutes.textContent = "00";
+        countdownItems.seconds.textContent = "00";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      countdownItems.days.textContent = formatNumber(days);
+      countdownItems.hours.textContent = formatNumber(hours);
+      countdownItems.minutes.textContent = formatNumber(minutes);
+      countdownItems.seconds.textContent = formatNumber(seconds);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("notify").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("formMessage").textContent = "Thank you. Your interest has been recorded for launch updates.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
